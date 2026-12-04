@@ -3,288 +3,512 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tu Nombre · Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Young+Serif&display=swap" rel="stylesheet" />
+  <title>Lucas Ferrara — Periodismo de Datos &amp; Comunicación Social</title>
   <style>
     :root {
-      --bg: #fff7ea;
-      --bg2: #fbeed6;
-      --band: #f6dfb8;
-      --ink: #2b160f;
-      --muted: #6b4a3a;
-      --line: #e3cba5;
-      --card: #fffdf8;
-      --accent: #b5441b;
-      --cream: #fff3e0;
-      --c1: #b5441b;
-      --c2: #e6a82a;
-      --c3: #6f7132;
-      --c4: #7a2430;
-      --c5: #d9742a;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+      --quote-bg: #f1f5f9;
     }
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 68px; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: "Figtree", system-ui, sans-serif;
-      font-size: 1.08rem;
-      line-height: 1.65;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
     }
-    h1, h2, h3, .serif { font-family: "Young Serif", Georgia, serif; font-weight: 400; }
-    a { color: inherit; }
-    .in { max-width: 1000px; margin: 0 auto; padding: 0 1.4rem; }
-    p { margin: 0 0 1rem; max-width: 44rem; }
 
-    /* Stepper nav */
-    .nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 30;
-      background: color-mix(in srgb, var(--bg) 92%, transparent);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
     }
-    .nav ol {
-      list-style: none; margin: 0 auto; padding: .55rem 1rem;
-      max-width: 1000px; display: flex; gap: .4rem; justify-content: center; flex-wrap: wrap;
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
     }
-    .nav a {
-      display: flex; align-items: center; gap: .4rem; text-decoration: none;
-      font-weight: 700; font-size: .88rem; padding: .28rem .7rem; border-radius: 99px;
+
+    .nav-brand {
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* BLOQUE 1: HERO NARRATIVO */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 2.25rem;
+      margin-bottom: 3rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 2.2rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 1.25rem;
+    }
+
+    .narrative-intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      margin: 0 0 1rem;
+    }
+
+    .narrative-secondary {
+      font-size: 0.98rem;
+      color: var(--muted);
+      margin: 0 0 1.75rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      color: #ffffff;
+      opacity: 0.92;
+    }
+
+    /* SECCIONES */
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin: 0 0 0.4rem;
+      letter-spacing: -0.01em;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+      font-size: 0.98rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.85rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.22rem;
+    }
+
+    .period {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0 0 1rem;
+      font-weight: 500;
+    }
+
+    .highlight-box {
+      background: var(--quote-bg);
+      border-left: 3px solid var(--accent);
+      padding: 0.85rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+      font-size: 0.94rem;
+    }
+
+    .viz-frame {
+      margin: 1.35rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    iframe {
+      width: 100%;
+      border: none;
+      display: block;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.1rem;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    li {
+      margin-bottom: 0.55rem;
+    }
+
+    .cert-list li {
+      margin-bottom: 0.85rem;
+    }
+
+    .cert-org {
+      display: block;
+      font-size: 0.88rem;
       color: var(--muted);
     }
-    .nav a i {
-      font-style: normal; display: grid; place-items: center;
-      width: 1.35rem; height: 1.35rem; border-radius: 50%;
-      border: 2px solid var(--line); font-size: .75rem;
-    }
-    .nav a.on { background: var(--accent); color: #fff; }
-    .nav a.on i { border-color: #fff; }
-    .progress { position: absolute; left: 0; bottom: -1px; height: 3px; width: 0; background: var(--c2); }
 
-    /* Hero */
-    .hero {
-      background: #3b1512; color: var(--cream);
-      padding: 6.8rem 0 4.5rem; overflow: hidden;
-    }
-    .hero .in { display: grid; grid-template-columns: 1.3fr .7fr; gap: 2.5rem; align-items: center; }
-    .hero h1 { font-size: clamp(2.3rem, 5.5vw, 4.1rem); line-height: 1.06; margin: 0 0 1.1rem; }
-    .hero h1 em { font-style: normal; color: var(--c2); }
-    .lede { font-size: 1.2rem; opacity: .92; }
-    .btn {
-      display: inline-block; background: var(--c2); color: #2b160f;
-      font-weight: 800; text-decoration: none; padding: .78rem 1.35rem;
-      border-radius: 99px; margin-top: .6rem;
-    }
-    .portrait {
-      aspect-ratio: 4/5; max-width: 300px; width: 100%; justify-self: center;
-      border-radius: 200px 200px 18px 18px;
-      background: linear-gradient(160deg, var(--c5), var(--c1));
-      display: grid; place-items: center; color: var(--cream); font-weight: 700;
-      box-shadow: -12px 12px 0 var(--c2);
+    a.repo-link {
+      display: inline-block;
+      margin-top: 0.25rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
     }
 
-    /* Secciones */
-    section { padding: 4.2rem 0; }
-    .alt1 { background: var(--bg2); }
-    .band { background: var(--band); }
-    h2 { font-size: clamp(1.85rem, 4vw, 2.8rem); line-height: 1.12; margin: 0 0 1rem; }
-    .stage .in { position: relative; }
-    .watermark {
-      position: absolute; right: 1.4rem; top: -2.2rem;
-      font-family: "Young Serif", serif; font-size: 8.5rem; line-height: 1;
-      color: var(--accent); opacity: .15; pointer-events: none;
+    a.repo-link:hover {
+      text-decoration: underline;
     }
 
-    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.8rem; }
-    .stat { border-radius: 14px; padding: 1.2rem; color: var(--cream); }
-    .stat b { display: block; font-family: "Young Serif", serif; font-size: 2.5rem; line-height: 1; font-weight: 400; }
-
-    .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .9rem; margin-top: 1.6rem; }
-    .pillar { border-radius: 14px; padding: 1.1rem; color: var(--cream); }
-    .pillar .tag { display: block; font-family: "Young Serif", serif; font-size: 2rem; line-height: 1; margin-bottom: .25rem; }
-    .pillar b { display: block; font-size: 1.1rem; margin-bottom: .3rem; }
-    .pillar span { font-size: .92rem; line-height: 1.4; display: block; }
-
-    .c1 { background: var(--c1); color: var(--cream); }
-    .c2 { background: var(--c2); color: #2b160f; }
-    .c3 { background: var(--c3); color: var(--cream); }
-    .c4 { background: var(--c4); color: var(--cream); }
-    .c5 { background: var(--c5); color: #2b160f; }
-
-    /* Timeline */
-    .tl { border-left: 4px solid var(--c2); padding-left: 1.8rem; margin: 1.8rem 0; }
-    .job {
-      position: relative; background: var(--card); border: 1px solid var(--line);
-      border-radius: 14px; padding: 1.1rem 1.3rem; margin-bottom: 1.1rem;
-    }
-    .job::before {
-      content: ""; position: absolute; left: -2.35rem; top: 1.35rem;
-      width: 1rem; height: 1rem; border-radius: 50%;
-      background: var(--accent); border: 4px solid var(--bg);
-    }
-    .job small { color: var(--muted); font-weight: 800; font-size: .84rem; }
-    .job h3 { margin: .15rem 0 .35rem; font-size: 1.35rem; }
-    .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; }
-    .chip { font-size: .8rem; font-weight: 700; padding: .2rem .7rem; border-radius: 99px; background: var(--band); }
-
-    /* Tarjetas de proyectos / piezas */
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
-    .card {
-      display: block; text-decoration: none; background: var(--card);
-      border: 1px solid var(--line); border-left: 7px solid var(--accent);
-      border-radius: 12px; padding: 1.1rem 1.2rem; transition: transform .2s, box-shadow .2s;
-    }
-    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(43, 22, 15, .12); }
-    .card:nth-child(2n) { border-left-color: var(--c2); }
-    .card:nth-child(3n) { border-left-color: var(--c3); }
-    .card small { display: block; color: var(--muted); font-weight: 700; font-size: .82rem; margin-bottom: .2rem; }
-    .card b { display: block; font-family: "Young Serif", serif; font-weight: 400; font-size: 1.15rem; }
-    .card span { display: block; color: var(--muted); font-size: .93rem; margin-top: .3rem; }
-
-    /* Cierre */
-    .contact { background: #3b1512; color: var(--cream); padding: 4.5rem 0 3.5rem; }
-    .contact h2 { color: var(--c2); }
-    footer { background: #2a0f0d; color: #e7c9a5; padding: 1.1rem 0; font-size: .9rem; }
-
-    @media (max-width: 800px) {
-      .hero .in { grid-template-columns: 1fr; }
-      .stats { grid-template-columns: 1fr; }
-      .watermark { font-size: 5.5rem; top: -1rem; }
+    footer {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border);
     }
   </style>
 </head>
 <body>
-  <nav class="nav" aria-label="Secciones">
-    <ol>
-      <li><a href="#eje-1" data-s="eje-1"><i>1</i><span>Eje 1</span></a></li>
-      <li><a href="#eje-2" data-s="eje-2"><i>2</i><span>Eje 2</span></a></li>
-      <li><a href="#eje-3" data-s="eje-3"><i>3</i><span>Eje 3</span></a></li>
-    </ol>
-    <div class="progress" id="progress"></div>
-  </nav>
-
-  <header class="hero">
-    <div class="in">
-      <div>
-        <h1>Hago <em>tu especialidad</em> con foco y método.</h1>
-        <p class="lede">Presentación breve de quién sos, qué resolvés y cómo está organizado el recorrido.</p>
-        <a class="btn" href="#sobre-mi">Empezar el recorrido ↓</a>
+  <div class="container">
+    <nav>
+      <a class="nav-brand" href="#inicio">Data by Lucas</a>
+      <div class="nav-links">
+        <a href="#inicio">Perfil</a>
+        <a href="#data-lab">Data Lab</a>
+        <a href="#experiencia">Radio &amp; Redacción</a>
+        <a href="#formacion">Formación &amp; Datos</a>
       </div>
-      <div class="portrait">Tu foto / arte</div>
-    </div>
-  </header>
+    </nav>
 
-  <section id="sobre-mi">
-    <div class="in">
-      <h2>Quién soy</h2>
-      <p>Resumen de tu formación, roles actuales y enfoque principal de trabajo.</p>
-      <div class="stats">
-        <div class="stat c1"><b>12+</b><span>Proyectos publicados</span></div>
-        <div class="stat c4"><b>5</b><span>Áreas o formatos</span></div>
-        <div class="stat c3"><b>3</b><span>Etapas clave</span></div>
+    <!-- BLOQUE 1: HERO CON IDENTIDAD DE COMUNICADOR SOCIAL -->
+    <header id="inicio" class="hero">
+      <span class="badge">Licenciado en Comunicación Social · Periodismo de Datos &amp; Audience Analytics</span>
+      <h1>Lucas Ferrara</h1>
+      <p class="subtitle">De la investigación periodística al análisis con Python y SQL: historias basadas en evidencia.</p>
+      <p class="narrative-intro">
+        Soy <strong>Licenciado en Comunicación Social por la Universidad Nacional de Cuyo (UNCuyo)</strong>. Mi trabajo parte de una premisa editorial clara: los datos públicos cobran sentido cuando se interrogan con rigor periodístico y se traducen en relatos comprensibles para la audiencia.
+      </p>
+      <p class="narrative-secondary">
+        Con experiencia en producción radial, redacción de contenidos complejos sobre tecnología e innovación y analítica digital, combino el oficio de comunicar en medios con herramientas técnicas de extracción, limpieza y visualización de datos (Python, SQL, Datawrapper y Flourish).
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="#data-lab">Ver investigaciones</a>
+        <a class="btn" href="https://github.com/lucasferrara015" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/lucasferrara-data-comunicacion" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:luca015ferrara@gmail.com">luca015ferrara@gmail.com</a>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <section class="alt1" id="metodologia">
-    <div class="in">
-      <h2>Cómo trabajo</h2>
-      <p>Explicá en pocas líneas el proceso o los pilares que atraviesan tus proyectos.</p>
-      <div class="pillars">
-        <div class="pillar c1"><span class="tag">01</span><b>Descubrir</b><span>Relevamiento, preguntas y fuentes.</span></div>
-        <div class="pillar c2"><span class="tag">02</span><b>Estructura</b><span>Orden, criterio y validación.</span></div>
-        <div class="pillar c3"><span class="tag">03</span><b>Construir</b><span>Ejecución técnica y detalle.</span></div>
-        <div class="pillar c5"><span class="tag">04</span><b>Comunicar</b><span>Narrativa clara y verificable.</span></div>
-      </div>
-    </div>
-  </section>
+    <main>
+      <!-- BLOQUE 2: DATA LAB (INVESTIGACIONES Y PROYECTOS) -->
+      <section id="data-lab">
+        <h2>Data Lab — Periodismo de Datos y Analítica</h2>
+        <p class="section-desc">
+          Bases de datos públicas auditadas en Python y SQL, transformadas en piezas visuales interactivas y repositorios reproducibles.
+        </p>
 
-  <section id="recorrido">
-    <div class="in">
-      <h2>Recorrido</h2>
-      <div class="tl">
-        <div class="job">
-          <small>2023 – Actualidad</small>
-          <h3>Rol o proyecto actual</h3>
-          <p>Qué hacés ahí y qué tipo de entregables generás.</p>
-          <div class="chips"><span class="chip">Pilar 01</span><span class="chip">Pilar 04</span></div>
+        <!-- Proyecto 1: PIB per cápita -->
+        <article class="card">
+          <div class="card-header">
+            <h3>El salto histórico de Neuquén: evolución del PBI per cápita provincial (1895–2023)</h3>
+            <span class="period">Economía Regional</span>
+          </div>
+          <p class="meta">Fuente: Argendata (Fundar) · Stack: Python (pandas), Datawrapper y Flourish</p>
+          <p>
+            A partir de series históricas en pesos constantes de 2004, reconstruí la trayectoria económica de seis jurisdicciones clave (Neuquén, CABA, Santa Fe, Córdoba, Buenos Aires y Mendoza). El cruce longitudinal revela un cambio estructural: Neuquén multiplicó por 19 su producto por habitante en poco más de un siglo, pasando de ser la economía más rezagada del grupo en 1895 a disputar el segundo lugar nacional junto a CABA.
+          </p>
+
+          <div class="viz-frame">
+            <iframe title="Evolución del PIB per cápita por provincia" src="https://datawrapper.dwcdn.net/JnLPA/1/" height="460"></iframe>
+          </div>
+
+          <div class="viz-frame">
+            <iframe title="Evolución histórica del PIB per cápita (Flourish)" src="https://public.flourish.studio/visualisation/31149784/embed" height="500"></iframe>
+          </div>
+
+          <a class="repo-link" href="https://github.com/lucasferrara015" target="_blank" rel="noopener">Explorar cuadernos de Python y documentación en GitHub →</a>
+          <div class="tags">
+            <span class="tag">Data Storytelling</span>
+            <span class="tag">Python / pandas</span>
+            <span class="tag">Datawrapper</span>
+            <span class="tag">Flourish</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 2: Minería SIACAM -->
+        <article class="card">
+          <div class="card-header">
+            <h3>El mapa de la minería en Argentina: 235 proyectos metalíferos y de litio</h3>
+            <span class="period">Recursos Naturales</span>
+          </div>
+          <p class="meta">Fuente: SIACAM (Secretaría de Minería) · Stack: Python (pandas) y Datawrapper</p>
+          <p>
+            Procesamiento y auditoría geográfica del padrón oficial del SIACAM para mapear la distribución territorial y el grado de madurez de la cartera minera argentina. Mediante scripts de estandarización en Python, categoricé cada yacimiento por mineral principal —Oro/Plata (88), Litio (66), Cobre (39) y otros minerales (42)— contrastando los 28 proyectos actualmente en producción frente a los 206 que transitan etapas de exploración, evaluación o construcción.
+          </p>
+
+          <div class="viz-frame">
+            <iframe title="Proyectos Mineros Metalíferos y de Litio en Argentina" aria-label="Map" src="https://datawrapper.dwcdn.net/5ZcL8/1/" height="540"></iframe>
+          </div>
+
+          <a class="repo-link" href="https://github.com/lucasferrara015/Proyectos-Mineros-Metaliferos-y-Litio" target="_blank" rel="noopener">Ver repositorio Proyectos-Mineros-Metaliferos-y-Litio en GitHub →</a>
+          <div class="tags">
+            <span class="tag">Auditoría de datos</span>
+            <span class="tag">Geolocalización</span>
+            <span class="tag">Symbol Map</span>
+            <span class="tag">Transparencia pública</span>
+          </div>
+        </article>
+
+        <!-- Proyectos adicionales del CV (SQL & Pipelines) -->
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-header">
+              <h3>Indicadores Macroeconómicos y Sociales</h3>
+              <span class="period">Python &amp; SQL</span>
+            </div>
+            <p class="meta">Fuentes: INDEC y Banco Mundial</p>
+            <p>
+              Desarrollo de pipelines automatizados en Python para la extracción, limpieza y auditoría de series temporales socioeconómicas, orientados a sustentar notas periodísticas verificadas.
+            </p>
+            <a class="repo-link" href="https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos" target="_blank" rel="noopener">Ver Portfolio-Periodismo-de-Datos →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Influencer CRM &amp; Audience Analytics</h3>
+              <span class="period">SQL Relacional</span>
+            </div>
+            <p class="meta">Modelado de datos y retorno de inversión</p>
+            <p>
+              Diseño de una base de datos relacional en SQL para auditar el engagement de audiencias, optimizar presupuestos publicitarios y medir la rentabilidad (ROI) de campañas digitales.
+            </p>
+            <a class="repo-link" href="https://github.com/lucasferrara015/SQL-analisis-influencer_crm" target="_blank" rel="noopener">Ver SQL-analisis-influencer_crm →</a>
+          </article>
         </div>
-        <div class="job">
-          <small>2021 – 2023</small>
-          <h3>Rol o etapa anterior</h3>
-          <p>Aprendizajes clave y contexto del trabajo.</p>
-          <div class="chips"><span class="chip">Pilar 02</span><span class="chip">Pilar 03</span></div>
+      </section>
+
+      <!-- BLOQUE 3: EXPERIENCIA EN RADIO, REDACCIÓN Y ANALÍTICA -->
+      <section id="experiencia">
+        <h2>Experiencia en Radio, Redacción y Analítica</h2>
+        <p class="section-desc">
+          Recorrido profesional articulando investigación periodística, producción de contenidos para medios y análisis de métricas.
+        </p>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Radio Universidad UNCuyo</h3>
+            <span class="period">2024</span>
+          </div>
+          <p class="meta">Productor y Columnista · Periodismo Tecnológico e Innovación</p>
+          <ul>
+            <li>Investigación, producción y redacción de contenidos sobre innovación, tecnología y transformación digital aplicados a la agenda pública.</li>
+            <li>Aplicación de narrativa basada en datos (<em>Data Storytelling</em>) para explicar fenómenos técnicos en formato radial y digital.</li>
+          </ul>
+          <div class="highlight-box">
+            <strong>Artículo destacado en Unidiversidad:</strong> <em>"Periodismo e IA: una guía para integrar la inteligencia artificial al trabajo periodístico y a los medios"</em> — producción editorial enfocada en criterios de uso, herramientas y ética profesional en redacciones.
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Radio Mosquitera</h3>
+            <span class="period">2016 – 2017</span>
+          </div>
+          <p class="meta">Productor y Columnista · Actualidad Social y Comunitaria</p>
+          <ul>
+            <li>Investigación periodística, redacción de guiones y producción integral de columnas sobre problemáticas sociales y territoriales.</li>
+            <li>Conducción al aire, realización de entrevistas y edición de piezas sonoras, traduciendo temas complejos a un lenguaje radial cercano y riguroso para la audiencia.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>OMTEL / ESM</h3>
+            <span class="period">2024 – 2025</span>
+          </div>
+          <p class="meta">Asesor Comercial · Gestión basada en indicadores (KPIs)</p>
+          <ul>
+            <li>Ventas consultivas mediante diagnóstico de necesidades del cliente y comunicación estratégica de propuestas.</li>
+            <li>Seguimiento diario de métricas comerciales (KPIs) para optimizar el embudo de ventas y mejorar la conversión de cuentas.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- BLOQUE 4: FORMACIÓN ACADÉMICA, CERTIFICACIONES EN DATOS Y STACK -->
+      <section id="formacion">
+        <h2>Formación Académica, Certificaciones y Stack</h2>
+        <p class="section-desc">
+          Base universitaria en comunicación social complementada con especialización continua en analítica de datos, bases de datos e inteligencia artificial.
+        </p>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Formación Universitaria y Certificaciones en Datos</h3>
+            <ul class="cert-list">
+              <li>
+                <strong>Licenciatura en Comunicación Social</strong>
+                <span class="cert-org">Universidad Nacional de Cuyo (UNCuyo) — Mendoza</span>
+              </li>
+              <li>
+                <strong>Analista de Bases de Datos</strong>
+                <span class="cert-org">Certificación · Gobierno de Mendoza &amp; Fundación Santísima Trinidad</span>
+              </li>
+              <li>
+                <strong>Google Data Analytics Professional Certificate</strong>
+                <span class="cert-org">Certificación profesional en limpieza, análisis y visualización de datos</span>
+              </li>
+              <li>
+                <strong>Google Digital Marketing &amp; E-commerce Professional Certificate</strong>
+                <span class="cert-org">Analítica de audiencias, métricas de engagement y estrategia digital</span>
+              </li>
+              <li>
+                <strong>Diplomaturas en IA &amp; Analítica de Datos y Metodologías Ágiles</strong>
+                <span class="cert-org">Universidad Metropolitana para la Educación y el Trabajo (UMET) — Scrum / Kanban</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Competencias y Herramientas</h3>
+            <ul>
+              <li><strong>Periodismo &amp; Narrativa:</strong> Data Storytelling, investigación periodística, periodismo tecnológico, redacción editorial, producción radial y comunicación institucional.</li>
+              <li><strong>Extracción y Bases de Datos:</strong> Python (<code>pandas</code>, web scraping, limpieza y auditoría de datasets) y SQL (modelado relacional y consultas).</li>
+              <li><strong>Visualización &amp; BI:</strong> Datawrapper, Flourish y Looker Studio.</li>
+              <li><strong>Audience Analytics:</strong> Comportamiento de audiencias, métricas de engagement, gestión de KPIs y análisis de ROI.</li>
+              <li><strong>Flujo Digital:</strong> Git, GitHub y publicación web en la nube.</li>
+            </ul>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
+    </main>
 
-  <section class="stage alt1" id="eje-1">
-    <div class="in">
-      <div class="watermark">A</div>
-      <h2>Eje 1: Investigación y análisis</h2>
-      <p>Contexto de este bloque y qué muestran los ejemplos seleccionados.</p>
-      <div class="grid">
-        <a class="card" href="#contacto"><small>Categoría · Año</small><b>Título del proyecto o pieza 1</b><span>Descripción breve del aporte y el resultado.</span></a>
-        <a class="card" href="#contacto"><small>Categoría · Año</small><b>Título del proyecto o pieza 2</b><span>Descripción breve del aporte y el resultado.</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="stage band" id="eje-2">
-    <div class="in">
-      <div class="watermark">B</div>
-      <h2>Eje 2: Producción y formatos</h2>
-      <p>Espacio ideal para embeds interactivos, capturas, publicaciones o casos.</p>
-      <div class="grid">
-        <a class="card" href="#contacto"><small>Formato · Medio</small><b>Caso destacado</b><span>Cómo se resolvió y qué herramienta o enfoque usaste.</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="stage" id="eje-3">
-    <div class="in">
-      <div class="watermark">C</div>
-      <h2>Eje 3: Docencia, difusión o recursos</h2>
-      <p>Talleres, guías, charlas, repositorios o materiales abiertos.</p>
-      <div class="grid">
-        <a class="card" href="#contacto"><small>Recurso · Comunidad</small><b>Guía o taller</b><span>Resumen de lo que compartís y a quién está dirigido.</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contacto">
-    <div class="in">
-      <h2>Conversemos</h2>
-      <p>Cerrá con una frase breve sobre qué tipo de colaboraciones, propuestas o consultas te interesa recibir.</p>
-      <a class="btn" href="mailto:tu@correo.com">Escribirme</a>
-    </div>
-  </section>
-
-  <footer>
-    <div class="in">Tu Nombre · Portfolio</div>
-  </footer>
-
-  <script>
-    const bar = document.getElementById("progress");
-    const links = [...document.querySelectorAll(".nav a[data-s]")];
-    const secs = links.map(a => document.getElementById(a.dataset.s)).filter(Boolean);
-
-    function onScroll() {
-      const h = document.documentElement.scrollHeight - window.innerHeight;
-      bar.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + "%";
-      let current = secs[0]?.id;
-      for (const s of secs) {
-        if (s.getBoundingClientRect().top <= 140) current = s.id;
-      }
-      links.forEach(a => a.classList.toggle("on", a.dataset.s === current));
-    }
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-  </script>
+    <footer>
+      <p>Lucas Ferrara · Mendoza, Argentina · Licenciado en Comunicación Social &amp; Periodista de Datos</p>
+    </footer>
+  </div>
 </body>
 </html>
