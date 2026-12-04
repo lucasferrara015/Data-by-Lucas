@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio CV — Periodismo de Datos y Medios</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* Bloque 1: Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 1rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    /* Secciones */
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin: 0 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .viz-frame {
+      margin: 1.25rem 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    iframe {
+      width: 100%;
+      border: none;
+      display: block;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 0.82rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      margin: 0.5rem 0;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#data-lab">Data Lab</a>
+      <a href="#experiencia">Experiencia en Medios</a>
+      <a href="#cv-stack">CV &amp; Stack</a>
+    </nav>
+
+    <!-- BLOQUE 1: HERO -->
+    <header id="inicio" class="hero">
+      <span class="badge">Periodismo de Datos &amp; Comunicación</span>
+      <h1>[Tu Nombre y Apellido]</h1>
+      <p class="lead">
+        Combino análisis y limpieza de datos con Python, visualización interactiva y experiencia periodística en radio para transformar bases públicas en historias claras y verificables.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="#data-lab">Explorar proyectos</a>
+        <a class="btn" href="https://github.com/[tu-usuario]" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/[tu-perfil]" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:[tu-email@ejemplo.com]">Contacto</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- BLOQUE 2: DATA LAB -->
+      <section id="data-lab">
+        <h2>Data Lab — Investigaciones y Visualizaciones</h2>
+
+        <!-- Proyecto 1: PIB per cápita -->
+        <article class="card">
+          <h3>El salto histórico de Neuquén: evolución del PBI per cápita provincial (1895–2023)</h3>
+          <p class="meta">Fuente: Argendata (Fundar) · Herramientas: Python (pandas), Datawrapper y Flourish</p>
+          <p>
+            Análisis longitudinal de la trayectoria económica de seis jurisdicciones argentinas (Neuquén, CABA, Santa Fe, Córdoba, Buenos Aires y Mendoza) en pesos constantes de 2004. El estudio destaca cómo Neuquén multiplicó por 19 su producto por habitante entre 1895 y 2023, pasando del último lugar al segundo puesto nacional.
+          </p>
+
+          <div class="viz-frame">
+            <iframe title="Evolución del PIB per cápita por provincia" src="https://datawrapper.dwcdn.net/JnLPA/1/" height="460"></iframe>
+          </div>
+
+          <div class="viz-frame">
+            <iframe title="Evolución histórica del PIB per cápita (Flourish)" src="https://public.flourish.studio/visualisation/31149784/embed" height="500"></iframe>
+          </div>
+
+          <p>
+            <a href="https://github.com/[tu-usuario]/[repo-pib-provincias]" target="_blank" rel="noopener">Ver cuaderno de Python, CSV y README en GitHub →</a>
+          </p>
+          <div class="tags">
+            <span class="tag">Python / pandas</span>
+            <span class="tag">Series históricas</span>
+            <span class="tag">Datawrapper</span>
+            <span class="tag">Flourish</span>
+          </div>
+        </article>
+
+        <!-- Proyecto 2: Minería SIACAM -->
+        <article class="card">
+          <h3>Proyectos Mineros Metalíferos y de Litio en Argentina</h3>
+          <p class="meta">Fuente: SIACAM (Secretaría de Minería) · Herramientas: Python (pandas) y Datawrapper</p>
+          <p>
+            Mapeo geográfico de 235 proyectos mineros en todo el país a partir del relevamiento oficial del SIACAM. Los datos fueron depurados y estandarizados en Python para clasificar cada yacimiento por mineral principal (Oro/Plata: 88, Litio: 66, Cobre: 39 y Otros minerales: 42) y estado de avance (28 en producción y 206 en etapas de exploración, evaluación o construcción).
+          </p>
+
+          <div class="viz-frame">
+            <iframe title="Proyectos Mineros Metalíferos y de Litio en Argentina" aria-label="Map" src="https://datawrapper.dwcdn.net/5ZcL8/1/" height="540"></iframe>
+          </div>
+
+          <p>
+            <a href="https://github.com/[tu-usuario]/Proyectos-Mineros-Metaliferos-y-Litio" target="_blank" rel="noopener">Ver repositorio Proyectos-Mineros-Metaliferos-y-Litio en GitHub →</a>
+          </p>
+          <div class="tags">
+            <span class="tag">Geolocalización</span>
+            <span class="tag">Estandarización ETL</span>
+            <span class="tag">Symbol Map</span>
+            <span class="tag">Minería y Litio</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- BLOQUE 3: EXPERIENCIA PERIODÍSTICA -->
+      <section id="experiencia">
+        <h2>Experiencia Periodística y en Medios</h2>
+        <div class="card">
+          <h3>Radio Universidad</h3>
+          <p class="meta">[Rol / Período — ej.: Redacción, Producción y Columnas Periodísticas]</p>
+          <ul>
+            <li>Producción periodística, cobertura de agenda pública y traducción de informes técnicos y datos oficiales a formatos radiales accesibles para la audiencia.</li>
+            <li>Investigación de fuentes, entrevistas y redacción de guiones y notas periodísticas con enfoque explicativo.</li>
+            <li>[Sumá acá algún programa específico, cobertura destacada o enlace a audios/notas si tenés.]</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- BLOQUE 4: CV & STACK -->
+      <section id="cv-stack">
+        <h2>CV y Stack Técnico</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Herramientas y Metodología</h3>
+            <ul>
+              <li><strong>Análisis y limpieza de datos:</strong> Python (<code>pandas</code>, manejo de CSV/Excel, pivoteo y validación geográfica).</li>
+              <li><strong>Visualización de datos:</strong> Datawrapper (mapas de símbolos y gráficos editoriales) y Flourish (series animadas e interactivas).</li>
+              <li><strong>Publicación web:</strong> HTML5, CSS3, gestión de repositorios en GitHub y despliegue en la nube (GitHub Pages / Netlify).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Formación y Perfil</h3>
+            <ul>
+              <li><strong>Formación:</strong> [Tu carrera / institución — ej.: Comunicación Social / Periodismo].</li>
+              <li><strong>Enfoque editorial:</strong> Periodismo de datos, transparencia pública, economía regional y recursos naturales.</li>
+              <li><strong>Ubicación:</strong> Mendoza, Argentina.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Portfolio de Periodismo de Datos · Desarrollado y publicado en la nube con GitHub.</p>
+    </footer>
+  </div>
+</body>
+</html>
