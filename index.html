@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio CV — Periodismo de Datos y Medios</title>
+  <title>Lucas Ferrara — Periodismo de Datos &amp; Comunicación Social</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -13,6 +13,7 @@
       --accent: #1d4ed8;
       --accent-soft: #eff6ff;
       --border: #e2e8f0;
+      --quote-bg: #f1f5f9;
     }
 
     * {
@@ -24,42 +25,57 @@
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.7;
     }
 
     .container {
       max-width: 960px;
       margin: 0 auto;
-      padding: 2.5rem 1.25rem 4rem;
+      padding: 2rem 1.25rem 4rem;
     }
 
     nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 1.25rem;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
       margin-bottom: 2.5rem;
       padding-bottom: 1rem;
       border-bottom: 1px solid var(--border);
       font-size: 0.95rem;
     }
 
-    nav a {
+    .nav-brand {
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .nav-links a {
       color: var(--muted);
       text-decoration: none;
       font-weight: 500;
     }
 
-    nav a:hover {
+    .nav-links a:hover {
       color: var(--accent);
     }
 
-    /* Bloque 1: Hero */
+    /* BLOQUE 1: HERO NARRATIVO */
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 2.25rem;
-      margin-bottom: 2.5rem;
+      border-radius: 14px;
+      padding: 2.5rem 2.25rem;
+      margin-bottom: 3rem;
     }
 
     .badge {
@@ -68,21 +84,35 @@
       color: var(--accent);
       font-size: 0.85rem;
       font-weight: 600;
-      padding: 0.25rem 0.75rem;
+      padding: 0.3rem 0.8rem;
       border-radius: 999px;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.9rem;
     }
 
     h1 {
-      margin: 0 0 0.5rem;
-      font-size: 2rem;
-      line-height: 1.2;
+      margin: 0 0 0.4rem;
+      font-size: 2.2rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
     }
 
-    .lead {
-      font-size: 1.1rem;
+    .subtitle {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 1.25rem;
+    }
+
+    .narrative-intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      margin: 0 0 1rem;
+    }
+
+    .narrative-secondary {
+      font-size: 0.98rem;
       color: var(--muted);
-      margin: 0 0 1.5rem;
+      margin: 0 0 1.75rem;
     }
 
     .links {
@@ -93,7 +123,7 @@
 
     .btn {
       display: inline-block;
-      padding: 0.55rem 1rem;
+      padding: 0.6rem 1.1rem;
       border-radius: 8px;
       text-decoration: none;
       font-size: 0.92rem;
@@ -101,6 +131,12 @@
       border: 1px solid var(--border);
       color: var(--text);
       background: var(--surface);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
     }
 
     .btn-primary {
@@ -109,15 +145,27 @@
       border-color: var(--accent);
     }
 
-    /* Secciones */
+    .btn-primary:hover {
+      color: #ffffff;
+      opacity: 0.92;
+    }
+
+    /* SECCIONES */
     section {
-      margin-bottom: 3rem;
+      margin-bottom: 3.5rem;
     }
 
     h2 {
-      font-size: 1.45rem;
-      margin: 0 0 1rem;
-      padding-bottom: 0.5rem;
+      font-size: 1.5rem;
+      margin: 0 0 0.4rem;
+      letter-spacing: -0.01em;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+      font-size: 0.98rem;
+      padding-bottom: 0.75rem;
       border-bottom: 2px solid var(--border);
     }
 
@@ -125,24 +173,51 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.75rem;
+      padding: 1.85rem;
       margin-bottom: 1.75rem;
     }
 
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
     .card h3 {
-      margin-top: 0;
-      margin-bottom: 0.5rem;
-      font-size: 1.2rem;
+      margin: 0;
+      font-size: 1.22rem;
+    }
+
+    .period {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.2rem 0.65rem;
+      border-radius: 6px;
     }
 
     .meta {
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       color: var(--muted);
-      margin-bottom: 1rem;
+      margin: 0 0 1rem;
+      font-weight: 500;
+    }
+
+    .highlight-box {
+      background: var(--quote-bg);
+      border-left: 3px solid var(--accent);
+      padding: 0.85rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+      font-size: 0.94rem;
     }
 
     .viz-frame {
-      margin: 1.25rem 0;
+      margin: 1.35rem 0;
       border: 1px solid var(--border);
       border-radius: 8px;
       overflow: hidden;
@@ -159,7 +234,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.5rem;
-      margin-top: 1rem;
+      margin-top: 1.1rem;
     }
 
     .tag {
@@ -173,8 +248,8 @@
 
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
     }
 
     ul {
@@ -183,14 +258,36 @@
     }
 
     li {
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .cert-list li {
+      margin-bottom: 0.85rem;
+    }
+
+    .cert-org {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    a.repo-link {
+      display: inline-block;
+      margin-top: 0.25rem;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a.repo-link:hover {
+      text-decoration: underline;
     }
 
     footer {
       text-align: center;
       font-size: 0.88rem;
       color: var(--muted);
-      padding-top: 1.5rem;
+      padding-top: 1.75rem;
       border-top: 1px solid var(--border);
     }
   </style>
@@ -198,38 +295,51 @@
 <body>
   <div class="container">
     <nav>
-      <a href="#inicio">Inicio</a>
-      <a href="#data-lab">Data Lab</a>
-      <a href="#experiencia">Experiencia en Medios</a>
-      <a href="#cv-stack">CV &amp; Stack</a>
+      <a class="nav-brand" href="#inicio">Data by Lucas</a>
+      <div class="nav-links">
+        <a href="#inicio">Perfil</a>
+        <a href="#data-lab">Data Lab</a>
+        <a href="#experiencia">Radio &amp; Redacción</a>
+        <a href="#formacion">Formación &amp; Datos</a>
+      </div>
     </nav>
 
-    <!-- BLOQUE 1: HERO -->
+    <!-- BLOQUE 1: HERO CON IDENTIDAD DE COMUNICADOR SOCIAL -->
     <header id="inicio" class="hero">
-      <span class="badge">Periodismo de Datos &amp; Comunicación</span>
-      <h1>[Tu Nombre y Apellido]</h1>
-      <p class="lead">
-        Combino análisis y limpieza de datos con Python, visualización interactiva y experiencia periodística en radio para transformar bases públicas en historias claras y verificables.
+      <span class="badge">Licenciado en Comunicación Social · Periodismo de Datos &amp; Audience Analytics</span>
+      <h1>Lucas Ferrara</h1>
+      <p class="subtitle">De la investigación periodística al análisis con Python y SQL: historias basadas en evidencia.</p>
+      <p class="narrative-intro">
+        Soy <strong>Licenciado en Comunicación Social por la Universidad Nacional de Cuyo (UNCuyo)</strong>. Mi trabajo parte de una premisa editorial clara: los datos públicos cobran sentido cuando se interrogan con rigor periodístico y se traducen en relatos comprensibles para la audiencia.
+      </p>
+      <p class="narrative-secondary">
+        Con experiencia en producción radial, redacción de contenidos complejos sobre tecnología e innovación y analítica digital, combino el oficio de comunicar en medios con herramientas técnicas de extracción, limpieza y visualización de datos (Python, SQL, Datawrapper y Flourish).
       </p>
       <div class="links">
-        <a class="btn btn-primary" href="#data-lab">Explorar proyectos</a>
-        <a class="btn" href="https://github.com/[tu-usuario]" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/[tu-perfil]" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="mailto:[tu-email@ejemplo.com]">Contacto</a>
+        <a class="btn btn-primary" href="#data-lab">Ver investigaciones</a>
+        <a class="btn" href="https://github.com/lucasferrara015" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/lucasferrara-data-comunicacion" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:luca015ferrara@gmail.com">luca015ferrara@gmail.com</a>
       </div>
     </header>
 
     <main>
-      <!-- BLOQUE 2: DATA LAB -->
+      <!-- BLOQUE 2: DATA LAB (INVESTIGACIONES Y PROYECTOS) -->
       <section id="data-lab">
-        <h2>Data Lab — Investigaciones y Visualizaciones</h2>
+        <h2>Data Lab — Periodismo de Datos y Analítica</h2>
+        <p class="section-desc">
+          Bases de datos públicas auditadas en Python y SQL, transformadas en piezas visuales interactivas y repositorios reproducibles.
+        </p>
 
         <!-- Proyecto 1: PIB per cápita -->
         <article class="card">
-          <h3>El salto histórico de Neuquén: evolución del PBI per cápita provincial (1895–2023)</h3>
-          <p class="meta">Fuente: Argendata (Fundar) · Herramientas: Python (pandas), Datawrapper y Flourish</p>
+          <div class="card-header">
+            <h3>El salto histórico de Neuquén: evolución del PBI per cápita provincial (1895–2023)</h3>
+            <span class="period">Economía Regional</span>
+          </div>
+          <p class="meta">Fuente: Argendata (Fundar) · Stack: Python (pandas), Datawrapper y Flourish</p>
           <p>
-            Análisis longitudinal de la trayectoria económica de seis jurisdicciones argentinas (Neuquén, CABA, Santa Fe, Córdoba, Buenos Aires y Mendoza) en pesos constantes de 2004. El estudio destaca cómo Neuquén multiplicó por 19 su producto por habitante entre 1895 y 2023, pasando del último lugar al segundo puesto nacional.
+            A partir de series históricas en pesos constantes de 2004, reconstruí la trayectoria económica de seis jurisdicciones clave (Neuquén, CABA, Santa Fe, Córdoba, Buenos Aires y Mendoza). El cruce longitudinal revela un cambio estructural: Neuquén multiplicó por 19 su producto por habitante en poco más de un siglo, pasando de ser la economía más rezagada del grupo en 1895 a disputar el segundo lugar nacional junto a CABA.
           </p>
 
           <div class="viz-frame">
@@ -240,12 +350,10 @@
             <iframe title="Evolución histórica del PIB per cápita (Flourish)" src="https://public.flourish.studio/visualisation/31149784/embed" height="500"></iframe>
           </div>
 
-          <p>
-            <a href="https://github.com/[tu-usuario]/[repo-pib-provincias]" target="_blank" rel="noopener">Ver cuaderno de Python, CSV y README en GitHub →</a>
-          </p>
+          <a class="repo-link" href="https://github.com/lucasferrara015" target="_blank" rel="noopener">Explorar cuadernos de Python y documentación en GitHub →</a>
           <div class="tags">
+            <span class="tag">Data Storytelling</span>
             <span class="tag">Python / pandas</span>
-            <span class="tag">Series históricas</span>
             <span class="tag">Datawrapper</span>
             <span class="tag">Flourish</span>
           </div>
@@ -253,60 +361,145 @@
 
         <!-- Proyecto 2: Minería SIACAM -->
         <article class="card">
-          <h3>Proyectos Mineros Metalíferos y de Litio en Argentina</h3>
-          <p class="meta">Fuente: SIACAM (Secretaría de Minería) · Herramientas: Python (pandas) y Datawrapper</p>
+          <div class="card-header">
+            <h3>El mapa de la minería en Argentina: 235 proyectos metalíferos y de litio</h3>
+            <span class="period">Recursos Naturales</span>
+          </div>
+          <p class="meta">Fuente: SIACAM (Secretaría de Minería) · Stack: Python (pandas) y Datawrapper</p>
           <p>
-            Mapeo geográfico de 235 proyectos mineros en todo el país a partir del relevamiento oficial del SIACAM. Los datos fueron depurados y estandarizados en Python para clasificar cada yacimiento por mineral principal (Oro/Plata: 88, Litio: 66, Cobre: 39 y Otros minerales: 42) y estado de avance (28 en producción y 206 en etapas de exploración, evaluación o construcción).
+            Procesamiento y auditoría geográfica del padrón oficial del SIACAM para mapear la distribución territorial y el grado de madurez de la cartera minera argentina. Mediante scripts de estandarización en Python, categoricé cada yacimiento por mineral principal —Oro/Plata (88), Litio (66), Cobre (39) y otros minerales (42)— contrastando los 28 proyectos actualmente en producción frente a los 206 que transitan etapas de exploración, evaluación o construcción.
           </p>
 
           <div class="viz-frame">
             <iframe title="Proyectos Mineros Metalíferos y de Litio en Argentina" aria-label="Map" src="https://datawrapper.dwcdn.net/5ZcL8/1/" height="540"></iframe>
           </div>
 
-          <p>
-            <a href="https://github.com/[tu-usuario]/Proyectos-Mineros-Metaliferos-y-Litio" target="_blank" rel="noopener">Ver repositorio Proyectos-Mineros-Metaliferos-y-Litio en GitHub →</a>
-          </p>
+          <a class="repo-link" href="https://github.com/lucasferrara015/Proyectos-Mineros-Metaliferos-y-Litio" target="_blank" rel="noopener">Ver repositorio Proyectos-Mineros-Metaliferos-y-Litio en GitHub →</a>
           <div class="tags">
+            <span class="tag">Auditoría de datos</span>
             <span class="tag">Geolocalización</span>
-            <span class="tag">Estandarización ETL</span>
             <span class="tag">Symbol Map</span>
-            <span class="tag">Minería y Litio</span>
+            <span class="tag">Transparencia pública</span>
           </div>
         </article>
-      </section>
 
-      <!-- BLOQUE 3: EXPERIENCIA PERIODÍSTICA -->
-      <section id="experiencia">
-        <h2>Experiencia Periodística y en Medios</h2>
-        <div class="card">
-          <h3>Radio Universidad</h3>
-          <p class="meta">[Rol / Período — ej.: Redacción, Producción y Columnas Periodísticas]</p>
-          <ul>
-            <li>Producción periodística, cobertura de agenda pública y traducción de informes técnicos y datos oficiales a formatos radiales accesibles para la audiencia.</li>
-            <li>Investigación de fuentes, entrevistas y redacción de guiones y notas periodísticas con enfoque explicativo.</li>
-            <li>[Sumá acá algún programa específico, cobertura destacada o enlace a audios/notas si tenés.]</li>
-          </ul>
+        <!-- Proyectos adicionales del CV (SQL & Pipelines) -->
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-header">
+              <h3>Indicadores Macroeconómicos y Sociales</h3>
+              <span class="period">Python &amp; SQL</span>
+            </div>
+            <p class="meta">Fuentes: INDEC y Banco Mundial</p>
+            <p>
+              Desarrollo de pipelines automatizados en Python para la extracción, limpieza y auditoría de series temporales socioeconómicas, orientados a sustentar notas periodísticas verificadas.
+            </p>
+            <a class="repo-link" href="https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos" target="_blank" rel="noopener">Ver Portfolio-Periodismo-de-Datos →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Influencer CRM &amp; Audience Analytics</h3>
+              <span class="period">SQL Relacional</span>
+            </div>
+            <p class="meta">Modelado de datos y retorno de inversión</p>
+            <p>
+              Diseño de una base de datos relacional en SQL para auditar el engagement de audiencias, optimizar presupuestos publicitarios y medir la rentabilidad (ROI) de campañas digitales.
+            </p>
+            <a class="repo-link" href="https://github.com/lucasferrara015/SQL-analisis-influencer_crm" target="_blank" rel="noopener">Ver SQL-analisis-influencer_crm →</a>
+          </article>
         </div>
       </section>
 
-      <!-- BLOQUE 4: CV & STACK -->
-      <section id="cv-stack">
-        <h2>CV y Stack Técnico</h2>
+      <!-- BLOQUE 3: EXPERIENCIA EN RADIO, REDACCIÓN Y ANALÍTICA -->
+      <section id="experiencia">
+        <h2>Experiencia en Radio, Redacción y Analítica</h2>
+        <p class="section-desc">
+          Recorrido profesional articulando investigación periodística, producción de contenidos para medios y análisis de métricas.
+        </p>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Radio Universidad UNCuyo</h3>
+            <span class="period">2024</span>
+          </div>
+          <p class="meta">Productor y Columnista · Periodismo Tecnológico e Innovación</p>
+          <ul>
+            <li>Investigación, producción y redacción de contenidos sobre innovación, tecnología y transformación digital aplicados a la agenda pública.</li>
+            <li>Aplicación de narrativa basada en datos (<em>Data Storytelling</em>) para explicar fenómenos técnicos en formato radial y digital.</li>
+          </ul>
+          <div class="highlight-box">
+            <strong>Artículo destacado en Unidiversidad:</strong> <em>"Periodismo e IA: una guía para integrar la inteligencia artificial al trabajo periodístico y a los medios"</em> — producción editorial enfocada en criterios de uso, herramientas y ética profesional en redacciones.
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>Radio Mosquitera</h3>
+            <span class="period">2016 – 2017</span>
+          </div>
+          <p class="meta">Productor y Columnista · Actualidad Social y Comunitaria</p>
+          <ul>
+            <li>Investigación periodística, redacción de guiones y producción integral de columnas sobre problemáticas sociales y territoriales.</li>
+            <li>Conducción al aire, realización de entrevistas y edición de piezas sonoras, traduciendo temas complejos a un lenguaje radial cercano y riguroso para la audiencia.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h3>OMTEL / ESM</h3>
+            <span class="period">2024 – 2025</span>
+          </div>
+          <p class="meta">Asesor Comercial · Gestión basada en indicadores (KPIs)</p>
+          <ul>
+            <li>Ventas consultivas mediante diagnóstico de necesidades del cliente y comunicación estratégica de propuestas.</li>
+            <li>Seguimiento diario de métricas comerciales (KPIs) para optimizar el embudo de ventas y mejorar la conversión de cuentas.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- BLOQUE 4: FORMACIÓN ACADÉMICA, CERTIFICACIONES EN DATOS Y STACK -->
+      <section id="formacion">
+        <h2>Formación Académica, Certificaciones y Stack</h2>
+        <p class="section-desc">
+          Base universitaria en comunicación social complementada con especialización continua en analítica de datos, bases de datos e inteligencia artificial.
+        </p>
+
         <div class="grid-2">
           <div class="card">
-            <h3>Herramientas y Metodología</h3>
-            <ul>
-              <li><strong>Análisis y limpieza de datos:</strong> Python (<code>pandas</code>, manejo de CSV/Excel, pivoteo y validación geográfica).</li>
-              <li><strong>Visualización de datos:</strong> Datawrapper (mapas de símbolos y gráficos editoriales) y Flourish (series animadas e interactivas).</li>
-              <li><strong>Publicación web:</strong> HTML5, CSS3, gestión de repositorios en GitHub y despliegue en la nube (GitHub Pages / Netlify).</li>
+            <h3>Formación Universitaria y Certificaciones en Datos</h3>
+            <ul class="cert-list">
+              <li>
+                <strong>Licenciatura en Comunicación Social</strong>
+                <span class="cert-org">Universidad Nacional de Cuyo (UNCuyo) — Mendoza</span>
+              </li>
+              <li>
+                <strong>Analista de Bases de Datos</strong>
+                <span class="cert-org">Certificación · Gobierno de Mendoza &amp; Fundación Santísima Trinidad</span>
+              </li>
+              <li>
+                <strong>Google Data Analytics Professional Certificate</strong>
+                <span class="cert-org">Certificación profesional en limpieza, análisis y visualización de datos</span>
+              </li>
+              <li>
+                <strong>Google Digital Marketing &amp; E-commerce Professional Certificate</strong>
+                <span class="cert-org">Analítica de audiencias, métricas de engagement y estrategia digital</span>
+              </li>
+              <li>
+                <strong>Diplomaturas en IA &amp; Analítica de Datos y Metodologías Ágiles</strong>
+                <span class="cert-org">Universidad Metropolitana para la Educación y el Trabajo (UMET) — Scrum / Kanban</span>
+              </li>
             </ul>
           </div>
+
           <div class="card">
-            <h3>Formación y Perfil</h3>
+            <h3>Competencias y Herramientas</h3>
             <ul>
-              <li><strong>Formación:</strong> [Tu carrera / institución — ej.: Comunicación Social / Periodismo].</li>
-              <li><strong>Enfoque editorial:</strong> Periodismo de datos, transparencia pública, economía regional y recursos naturales.</li>
-              <li><strong>Ubicación:</strong> Mendoza, Argentina.</li>
+              <li><strong>Periodismo &amp; Narrativa:</strong> Data Storytelling, investigación periodística, periodismo tecnológico, redacción editorial, producción radial y comunicación institucional.</li>
+              <li><strong>Extracción y Bases de Datos:</strong> Python (<code>pandas</code>, web scraping, limpieza y auditoría de datasets) y SQL (modelado relacional y consultas).</li>
+              <li><strong>Visualización &amp; BI:</strong> Datawrapper, Flourish y Looker Studio.</li>
+              <li><strong>Audience Analytics:</strong> Comportamiento de audiencias, métricas de engagement, gestión de KPIs y análisis de ROI.</li>
+              <li><strong>Flujo Digital:</strong> Git, GitHub y publicación web en la nube.</li>
             </ul>
           </div>
         </div>
@@ -314,7 +507,7 @@
     </main>
 
     <footer>
-      <p>Portfolio de Periodismo de Datos · Desarrollado y publicado en la nube con GitHub.</p>
+      <p>Lucas Ferrara · Mendoza, Argentina · Licenciado en Comunicación Social &amp; Periodista de Datos</p>
     </footer>
   </div>
 </body>
