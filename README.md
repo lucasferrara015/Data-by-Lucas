@@ -1,75 +1,116 @@
-# React + TypeScript + Vite
+# DATA by Lucas | Portfolio de Periodismo de Datos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Comunicación · Datos · Investigación**
 
-Currently, two official plugins are available:
+Portfolio personal de Lucas Ferrara, Licenciado en Comunicación Social (UNCUYO), orientado al periodismo de datos, el análisis y la visualización de información.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El proyecto reúne investigaciones y trabajos que combinan comunicación, análisis de datos y herramientas tecnológicas para transformar información en historias comprensibles.
 
-## React Compiler
+🌐 **Portfolio online:** [data-by-lucas.vercel.app](https://data-by-lucas.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Sobre el proyecto
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+DATA by Lucas es un sitio web desarrollado para presentar proyectos de análisis, investigación y visualización de datos.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+La propuesta integra herramientas de desarrollo frontend con recursos de análisis y visualización, priorizando la claridad narrativa, la exploración de información y la comunicación de resultados.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tecnologías utilizadas
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Tecnología | Aplicación |
+|---|---|
+| React | Desarrollo de interfaces y componentes |
+| TypeScript | Tipado estático y organización del código |
+| Vite | Entorno de desarrollo y compilación |
+| CSS | Diseño visual y estilos |
+| Git & GitHub | Control de versiones y gestión del repositorio |
+| Vercel | Despliegue y publicación del sitio |
 
+## Secciones del portfolio
+
+- **Inicio:** presentación personal e identidad del proyecto.
+- **Sobre mí:** formación académica, perfil profesional y experiencia.
+- **Metodología:** etapas de trabajo con datos, desde la recolección hasta la comunicación de resultados.
+- **Proyectos:** investigaciones y visualizaciones interactivas.
+- **Contacto:** enlaces profesionales y canales de comunicación.
+
+## Proyectos destacados
+
+### 01. Proyectos mineros metalíferos y de litio en Argentina
+
+Análisis geográfico y procesamiento de información sobre una cartera de 235 proyectos mineros. Visualización interactiva mediante Datawrapper.
+
+**Herramientas:** Python · Datawrapper · Análisis de datos.
+
+### 02. PIB per cápita por provincias argentinas (1895–2023)
+
+Análisis de la evolución histórica del producto bruto interno per cápita por provincia, expresado en pesos constantes de 2004.
+
+**Herramientas:** Python · Análisis de datos · Flourish.
+
+### 03. Inflación en Argentina (2025–2026)
+
+Análisis de la evolución del índice de precios al consumidor (IPC), con indicadores mensuales e interanuales a partir de datos públicos.
+
+**Herramientas:** Python · API · Análisis de datos · Flourish.
+
+---
+
+## Visualización del sitio
+
+El portfolio incorpora visualizaciones interactivas y recursos externos para explorar los resultados de cada investigación.
+
+La identidad visual combina una estética editorial con elementos tecnológicos, utilizando una paleta de azul petróleo, tonos neutros y acentos turquesa.
+
+## Instalación y ejecución local
+
+Para ejecutar el proyecto en un entorno de desarrollo:
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/lucasferrara015/Data-by-Lucas.git
+
+# Ingresar al directorio
+cd Data-by-Lucas
+
+# Instalar dependencias
+npm install
+
+# Iniciar el servidor de desarrollo
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Para generar la versión de producción:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build
 ```
+
+Los archivos compilados se generan en el directorio `dist/`.
+
+## Despliegue
+
+El sitio está publicado mediante **Vercel**, conectado al repositorio de GitHub.
+
+Cada actualización incorporada a la rama principal puede generar un nuevo despliegue automático.
+
+🌐 [Ver portfolio online](https://data-by-lucas.vercel.app/)
+
+---
+
+## Autor
+
+**Lucas Ferrara**
+
+Licenciado en Comunicación Social — Universidad Nacional de Cuyo (UNCUYO).
+
+Intereses profesionales: Periodismo de Datos · Data Analytics · Business Intelligence · Visualización de Datos · Comunicación Digital.
+
+- **GitHub:** [@lucasferrara015](https://github.com/lucasferrara015)
+- **LinkedIn:** [Lucas Ferrara](https://www.linkedin.com/in/lucasferrara-data-comunicacion/)
+- **Email:** luca015ferrara@gmail.com
+
+---
+
+*Los datos también cuentan historias.*
