@@ -813,3 +813,81 @@ main {
   }
 }
 
+.methodology-foundations {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(16, 43, 53, 0.15);
+  max-width: 760px;
+}
+
+.methodology-foundations h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #102b35;
+  margin-bottom: 16px;
+}
+
+.methodology-foundations p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #52666b;
+  margin-bottom: 12px;
+}
+
+.methodology-foundations em {
+  color: #102b35;
+  font-style: italic;
+}
+
+.quote-attribution {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: #789096;
+  font-style: italic;
+}
+
+
+.contact-quote {
+  max-width: 850px;
+}
+
+.contact-quote h2 {
+  margin-bottom: 0;
+}
+
+.quote-attribution {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.attribution-line {
+  display: block;
+  width: 32px;
+  min-width: 32px;
+  height: 1px;
+  background: #55c2aa;
+}
+
+.quote-attribution p {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: #789096;
+}
+
+.quote-attribution strong {
+  color: #52666b;
+  font-weight: 600;
+}
+
+.contact-message {
+  margin-top: 36px;
+}
+
+

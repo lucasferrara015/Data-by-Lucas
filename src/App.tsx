@@ -1,6 +1,5 @@
 import './App.css'
 
-
 const projects = [
   {
     number: '01',
@@ -10,11 +9,12 @@ const projects = [
       'Análisis geográfico y limpieza de datos sobre la cartera de 235 proyectos mineros metalíferos y de litio en Argentina. Visualización interactiva mediante un mapa de símbolos (Symbol map) publicado en Datawrapper.',
     tools: 'Python · Datawrapper',
     status: 'PROYECTO DESARROLLADO',
-    repository: 'https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos/tree/main/Proyectos%20Mineros%20Metal%C3%ADferos%20y%20de%20Litio%20en%20Argentina%20(SIACAM)',
-   visualization: {
-  platform: 'datawrapper',
-  id: '5ZcL8',
-},
+    repository:
+      'https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos/tree/main/Proyectos%20Mineros%20Metal%C3%ADferos%20y%20de%20Litio%20en%20Argentina%20(SIACAM)',
+    visualization: {
+      platform: 'datawrapper',
+      id: '5ZcL8',
+    },
   },
   {
     number: '02',
@@ -24,11 +24,12 @@ const projects = [
       'Análisis periodístico y visualización de las asimetrías económicas regionales y la trayectoria histórica del PIB per cápita en las 24 jurisdicciones argentinas, expresado en pesos constantes de 2004.',
     tools: 'Python · Data Analysis · Data Visualization',
     status: 'PROYECTO DESARROLLADO',
-    repository: 'https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos/tree/main/Evoluci%C3%B3n_del_PIB_per_c%C3%A1pita%2C_provincias',
+    repository:
+      'https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos/tree/main/Evoluci%C3%B3n_del_PIB_per_c%C3%A1pita%2C_provincias',
     visualization: {
-  platform: 'flourish',
-  id: '31149784',
-},
+      platform: 'flourish',
+      id: '31149784',
+    },
   },
   {
     number: '03',
@@ -38,13 +39,15 @@ const projects = [
       'Proyecto de periodismo de datos centrado en la extracción, auditoría y visualización de la evolución mensual e interanual del Índice de Precios al Consumidor (IPC) a nivel nacional, utilizando datos públicos.',
     tools: 'Python · API · Data Analysis',
     status: 'PROYECTO DESARROLLADO',
-    repository: 'https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos/tree/main/An%C3%A1lisis%20de%20la%20evoluci%C3%B3n%20de%20la%20Inflaci%C3%B3n%202025%20-%202026',
-       visualization: {
+    repository:
+      'https://github.com/lucasferrara015/Portfolio-Periodismo-de-Datos/tree/main/An%C3%A1lisis%20de%20la%20evoluci%C3%B3n%20de%20la%20Inflaci%C3%B3n%202025%20-%202026',
+    visualization: {
       platform: 'flourish',
       id: '30636592',
     },
   },
 ]
+
 function ProjectVisualization({
   platform,
   id,
@@ -165,24 +168,24 @@ function App() {
         </div>
 
         <div className="hero-visual">
-  <div className="visual-label">LUCAS FERRARA / PROFILE</div>
+          <div className="visual-label">LUCAS FERRARA / PROFILE</div>
 
-  <div className="portrait-frame">
-    <img
-      src="/images/lucas-ferrara.png"
-      alt="Retrato profesional"
-      className="profile-photo"
-    />
+          <div className="portrait-frame">
+            <img
+              src="/images/lucas-ferrara.png"
+              alt="Retrato profesional"
+              className="profile-photo"
+            />
 
-    <div className="portrait-overlay">
-      <span>COMMUNICATION</span>
-      <span>DATA ANALYSIS</span>
-      <span>DATA STORYTELLING</span>
-    </div>
-  </div>
+            <div className="portrait-overlay">
+              <span>COMMUNICATION</span>
+              <span>DATA ANALYSIS</span>
+              <span>DATA STORYTELLING</span>
+            </div>
+          </div>
 
-  <div className="visual-index">LF — 001 / MENDOZA</div>
-</div>
+          <div className="visual-index">LF — 001 / MENDOZA</div>
+        </div>
       </section>
 
       <section className="ticker">
@@ -220,7 +223,7 @@ function App() {
             <p>
               Integro herramientas de análisis, programación y visualización
               para investigar fenómenos, transformar bases de datos complejas
-               en historias claras, rigurosas y de alto impacto visual.
+              en historias claras, rigurosas y de alto impacto visual.
             </p>
             <p>
               Me interesa especialmente el cruce entre periodismo, análisis
@@ -253,6 +256,33 @@ function App() {
             </article>
           ))}
         </div>
+
+       <div className="methodology-foundations">
+  <h3>Fundamentos metodológicos</h3>
+
+  <p>
+    Esta metodología sintetiza mi formación en{' '}
+    <strong>Comunicación Social (UNCUYO)</strong>, las herramientas y
+    métodos del{' '}
+    <strong>Google Data Analytics Professional Certificate</strong> y
+    el enfoque visual de <strong>Storytelling with Data</strong>,
+    de Cole Nussbaumer Knaflic.
+  </p>
+
+          <p>
+            Integra herramientas de análisis y procesamiento de datos con
+            principios de visualización, construcción narrativa y comunicación
+            clara. La formación periodística aporta el enfoque en la
+            investigación, el contraste de fuentes y la contextualización de
+            los hallazgos.
+          </p>
+
+          <p>
+            El objetivo es ir más allá de presentar cifras: comprender los
+            datos, verificar qué muestran y transformarlos en información
+            significativa para la audiencia.
+          </p>
+        </div>
       </section>
 
       <section className="projects-section section" id="proyectos">
@@ -269,103 +299,103 @@ function App() {
           </p>
         </div>
 
-       
-<div className="projects-grid">
-  {projects.map((project) => (
-    <article className="project-card" key={project.number}>
-      <div className="project-top">
-        <span>{project.number} / 03</span>
-        <span>↗</span>
-      </div>
+        <div className="projects-grid">
+          {projects.map((project) => (
+            <article className="project-card" key={project.number}>
+              <div className="project-top">
+                <span>{project.number} / 03</span>
+                <span>↗</span>
+              </div>
 
-      <span className="project-category">
-        {project.category}
-      </span>
+              <span className="project-category">{project.category}</span>
 
-      <h3>{project.title}</h3>
-      <p>{project.description}</p>
+              <h3>{project.title}</h3>
+              <p>{project.description}</p>
 
-      <div className="project-bottom">
-        <span>{project.tools}</span>
-        <small>{project.status}</small>
-      </div>
+              <div className="project-bottom">
+                <span>{project.tools}</span>
+                <small>{project.status}</small>
+              </div>
 
-      <ProjectVisualization
-        platform={project.visualization.platform}
-        id={project.visualization.id}
-      />
+              <ProjectVisualization
+                platform={project.visualization.platform}
+                id={project.visualization.id}
+              />
 
+              <a
+                href={project.repository}
+                target="_blank"
+                rel="noreferrer"
+                className="project-link"
+              >
+                Ver proyecto en GitHub ↗
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      
+
+<section className="contact-section section" id="contacto">
+  <div className="section-heading">
+    <span className="section-number">04 — CONTACTO</span>
+    <span className="section-tag">CONECTEMOS</span>
+  </div>
+
+  <div className="contact-content">
+    {/* 1. Frase principal */}
+    <h2 className="contact-title">
+      Las buenas historias
+      <br />
+      <span>empiezan con preguntas.</span>
+    </h2>
+
+    {/* 2. Atribución */}
+    <p className="contact-attribution">
+      Una reflexión inspirada en los principios de{" "}
+      <strong>Storytelling with Data</strong>, de Cole Nussbaumer Knaflic.
+    </p>
+
+    {/* 3. Mensaje profesional */}
+    <p className="contact-message">
+      <strong>
+        Abierto a oportunidades profesionales, proyectos de investigación
+        y colaboraciones vinculadas con datos y comunicación.
+      </strong>
+    </p>
+
+    {/* 4. Enlaces */}
+    <div className="contact-links">
       <a
-        href={project.repository}
+        href="https://github.com/lucasferrara015"
         target="_blank"
         rel="noreferrer"
-        className="project-link"
+        className="button-primary"
       >
-        Ver proyecto en GitHub ↗
+        GitHub <span>↗</span>
       </a>
-    </article>
-  ))}
-</div>
 
+      <a
+        href="mailto:luca015ferrara@gmail.com"
+        className="button-primary"
+      >
+        Email <span>↗</span>
+      </a>
 
-             
-      </section>
-
-      <section className="contact-section section" id="contacto">
-        <div className="section-heading">
-          <span className="section-number">04 — CONTACTO</span>
-          <span className="section-tag">CONECTEMOS</span>
+      <a
+        href="https://www.linkedin.com/in/lucasferrara-data-comunicacion/"
+        target="_blank"
+        rel="noreferrer"
+        className="button-primary"
+      >
+        LinkedIn <span>↗</span>
+      </a>
         </div>
+  </div>
+</section>
 
-        <h2>
-          Las buenas historias
-          <br />
-          <span>empiezan con preguntas.</span>
-        </h2>
-
-        <p>
-          Abierto a oportunidades profesionales, proyectos de investigación
-          y colaboraciones vinculadas con datos y comunicación.
-        </p>
-
-        
-<div className="contact-links">
-  <a
-    href="https://github.com/lucasferrara015"
-    target="_blank"
-    rel="noreferrer"
-    className="button-primary"
-  >
-    GitHub <span>↗</span>
-  </a>
-
-  <a
-    href="mailto:luca015ferrara@gmail.com"
-    className="button-primary"
-  >
-    Email <span>↗</span>
-  </a>
-
-  <a
-    href="https://www.linkedin.com/in/lucasferrara-data-comunicacion/"
-    target="_blank"
-    rel="noreferrer"
-    className="button-primary"
-  >
-    LinkedIn <span>↗</span>
-  </a>
-</div>
-
-      </section>
-
-      <footer className="footer">
-        <a className="brand" href="#inicio">
-          DATA<span> by Lucas.</span>
-        </a>
-        <span>COMUNICACIÓN · DATOS · INVESTIGACIÓN</span>
-        <span>© 2026 LUCAS FERRARA</span>
-      </footer>
-    </main>
+</main>
   )
 }
 
